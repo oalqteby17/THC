@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THC – Where Tomorrow Takes Flight</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="20,2 38,36 2,36" fill="none" stroke="white" stroke-width="2.5"/>
+      <line x1="20" y1="2" x2="20" y2="36" stroke="white" stroke-width="2"/>
+    </svg>
+    <span>THC</span>
+  </a>
+  <div class="nav-right">
+    <div class="nav-lang">
+      <span>En</span>
+      <span class="sep">|</span>
+      <span>عربي</span>
+    </div>
+    <button class="btn-book">Book Now</button>
+    <div class="nav-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ── HERO ── -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-side-label">Scroll Down</div>
+  <div class="hero-content">
+    <p class="hero-tag">The Helicopter Company</p>
+    <h1 class="hero-title">
+      Where Tomorrow<br>
+      <em>Takes Flight</em>
+    </h1>
+  </div>
+  <div class="hero-scroll-hint" onclick="document.querySelector('.creating').scrollIntoView({behavior:'smooth'})">
+    <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg>
+  </div>
+</section>
+
+
+<!-- ── CREATING A NEW INDUSTRY ── -->
+<section class="creating" id="about">
+  <div class="creating-visual reveal-left">
+    <div style="position:absolute;inset:0;background:var(--cream);"></div>
+    <svg style="position:absolute;top:0;left:0;height:100%;width:200px;" viewBox="0 0 200 600" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="0,0 80,60 0,120"    fill="#E8372A" opacity=".95"/>
+      <polygon points="0,120 80,180 0,240" fill="#E8372A" opacity=".95"/>
+      <polygon points="0,240 80,300 0,360" fill="#E8372A" opacity=".95"/>
+      <polygon points="0,360 80,420 0,480" fill="#E8372A" opacity=".95"/>
+      <polygon points="0,480 80,540 0,600" fill="#E8372A" opacity=".95"/>
+      <polygon points="80,0 160,60 80,120"    fill="#E8372A" opacity=".4"/>
+      <polygon points="80,120 160,180 80,240" fill="#E8372A" opacity=".4"/>
+      <polygon points="80,240 160,300 80,360" fill="#E8372A" opacity=".4"/>
+      <polygon points="80,360 160,420 80,480" fill="#E8372A" opacity=".4"/>
+      <polygon points="80,480 160,540 80,600" fill="#E8372A" opacity=".4"/>
+    </svg>
+    <div class="creating-img-wrap">
+      <img src="https://images.unsplash.com/photo-1608346128025-1896b97a6fa7?w=800&q=80" alt="Helicopter crew" />
+    </div>
+  </div>
+  <div class="creating-text reveal-right">
+    <p class="label-red">Creating</p>
+    <h2 class="section-title">A NEW<br>INDUSTRY</h2>
+    <p class="body-text">Welcome to The Helicopter Company (THC), the first national commercial helicopter company in Saudi Arabia.</p>
+    <p class="body-text">Since its establishment in 2018 by the Public Investment Fund (PIF), THC has been building a new and robust aviation ecosystem while maintaining the highest standards of safety and excellence.</p>
+    <p class="body-text">THC is a unique company on a mission to become Saudi Arabia's General Aviation Champion.</p>
+    <a href="#" class="btn-outline">Discover</a>
+  </div>
+</section>
+
+
+<!-- ── SERVICES: FLYING INTO NEW HORIZONS ── -->
+<section class="services" id="services">
+
+  <!-- One background layer per service — JS crossfades between them -->
+  <div class="services-bg-layer active" data-svc="0"
+       style="background-image:url('https://images.unsplash.com/photo-1540962351504-03099e0a754b?w=1600&q=80')"></div>
+  <div class="services-bg-layer" data-svc="1"
+       style="background-image:url('https://images.unsplash.com/photo-1474302770737-173ee21bab63?w=1600&q=80')"></div>
+  <div class="services-bg-layer" data-svc="2"
+       style="background-image:url('https://images.unsplash.com/photo-1586771107445-d3ca888129ff?w=1600&q=80')"></div>
+  <div class="services-bg-layer" data-svc="3"
+       style="background-image:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600&q=80')"></div>
+  <div class="services-bg-layer" data-svc="4"
+       style="background-image:url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1600&q=80')"></div>
+
+  <div class="services-overlay"></div>
+
+  <div class="services-inner">
+    <div class="services-left reveal">
+      <p class="services-label">Services</p>
+      <h2 class="services-title">Flying Into<br>New Horizons</h2>
+      <ul class="service-list" id="serviceList">
+        <li class="active" data-idx="0" data-cap="Helicopter Emergency Medical Service (HEMS)" data-sub="Life-Saving Medical Transport">
+          Helicopter Emergency Medical Service (HEMS)
+        </li>
+        <li data-idx="1" data-cap="Aerial Work" data-sub="Professional Aerial Operations">
+          Aerial Work
+        </li>
+        <li data-idx="2" data-cap="Lifting" data-sub="Heavy & Precision Lift Solutions">
+          Lifting
+        </li>
+        <li data-idx="3" data-cap="Private Charters" data-sub="Exclusive Private Travel">
+          Private Charters
+        </li>
+        <li data-idx="4" data-cap="Tourism" data-sub="Unforgettable Aerial Experiences">
+          Tourism
+        </li>
+      </ul>
+    </div>
+    <div class="services-right reveal">
+      <p class="service-caption-title" id="svcTitle">Helicopter Emergency Medical Service (HEMS)</p>
+      <p class="service-caption-sub"   id="svcSub">Life-Saving Medical Transport</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── SAFETY ── -->
+<section class="safety" id="safety">
+  <h2 class="reveal">Complying to the Highest<br>Safety Standards</h2>
+  <p class="reveal" style="transition-delay:.1s">
+    At THC, safety is at the core of everything we do. We are steadfast in our pursuit of excellence,
+    and we know that starts with a rock-solid commitment to safety and quality.
+  </p>
+  <div class="safety-icons">
+    <div class="safety-icon reveal" style="transition-delay:.1s">
+      <div class="icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <span>Safety First</span>
+    </div>
+    <div class="safety-icon reveal" style="transition-delay:.2s">
+      <div class="icon-wrap">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      </div>
+      <span>24/7 Operations</span>
+    </div>
+    <div class="safety-icon reveal" style="transition-delay:.3s">
+      <div class="icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <span>Certified Excellence</span>
+    </div>
+    <div class="safety-icon reveal" style="transition-delay:.4s">
+      <div class="icon-wrap">
+        <svg viewBox="0 0 24 24">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+      </div>
+      <span>Expert Crew</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── FLEET ── -->
+<section class="fleet" id="fleet">
+  <div class="fleet-text reveal-left">
+    <p class="big-title">Expanding<br>Our Fleet</p>
+    <a href="#" class="btn-outline">Discover our Fleets</a>
+  </div>
+  <div class="fleet-img reveal-right">
+    <img src="./pics/AW139 (EMS) 1.png" alt="THC Helicopter Fleet" />
+  </div>
+</section>
+
+
+<!-- ── STATS ── -->
+<section class="stats">
+  <h3 class="reveal"><span>THC</span> IN NUMBERS</h3>
+  <div class="stats-grid">
+    <div class="stat-item reveal" style="transition-delay:.05s">
+      <div class="stat-num" data-target="700">0+</div>
+      <div class="stat-label">Employees</div>
+    </div>
+    <div class="stat-item reveal" style="transition-delay:.1s">
+      <div class="stat-num" data-target="15">0+</div>
+      <div class="stat-label">Bases</div>
+    </div>
+    <div class="stat-item reveal" style="transition-delay:.15s">
+      <div class="stat-num" data-target="45">0+</div>
+      <div class="stat-label">Fleet Size</div>
+    </div>
+    <div class="stat-item reveal" style="transition-delay:.2s">
+      <div class="stat-num" data-target="8000">0+</div>
+      <div class="stat-label">Flight Hours</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="20,2 38,36 2,36" fill="none" stroke="white" stroke-width="2.5"/>
+          <line x1="20" y1="2" x2="20" y2="36" stroke="white" stroke-width="2"/>
+        </svg>
+        <span>THC</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <ul>
+        <li><a href="#">Culture</a></li>
+        <li><a href="#">Leadership</a></li>
+        <li><a href="#">Latest News</a></li>
+        <li><a href="#">Media Gallery</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Helicopter Emergency Medical Service (HEMS)</a></li>
+        <li><a href="#">Aerial Work</a></li>
+        <li><a href="#">Lifting</a></li>
+        <li><a href="#">Private Charters</a></li>
+        <li><a href="#">Tourism</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="#">Safety & Quality</a></li>
+        <li><a href="#">Fleet</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Chevron decoration -->
+  <div style="position:relative; overflow:hidden; height:90px; margin: 0 -60px;">
+    <svg style="position:absolute;right:0;bottom:0;" width="320" height="90" viewBox="0 0 320 90" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="0,45 45,0 90,45 45,90"      fill="#E8372A" opacity=".9"/>
+      <polygon points="45,45 90,0 135,45 90,90"    fill="#E8372A" opacity=".5"/>
+      <polygon points="90,45 135,0 180,45 135,90"  fill="#E8372A" opacity=".9"/>
+      <polygon points="135,45 180,0 225,45 180,90" fill="#E8372A" opacity=".5"/>
+      <polygon points="180,45 225,0 270,45 225,90" fill="#E8372A" opacity=".9"/>
+      <polygon points="225,45 270,0 315,45 270,90" fill="#E8372A" opacity=".5"/>
+    </svg>
+  </div>
+
+  <div class="footer-bottom">
+    <div>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Cookie Policy</a>
+      <span>© 2023 The Helicopter &amp; Jet Company</span>
+    </div>
+    <div class="footer-social">
+      <span style="margin-right:6px;font-size:.8rem;color:rgba(255,255,255,.4)">Stay in Touch</span>
+      <a href="#" title="Twitter">𝕏</a>
+      <a href="#" title="LinkedIn">in</a>
+      <a href="#" title="Instagram">◎</a>
+    </div>
+  </div>
+</footer>
+
+
+<!-- JavaScript — loaded at the end so the DOM is fully ready -->
+<script src="script.js"></script>
+</body>
+</html>
